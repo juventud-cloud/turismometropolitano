@@ -1,0 +1,5 @@
+const cacheName='turismo53-offline-v1';
+const offline='<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sin conexión</title><body style="margin:0;padding:30px;background:#0b1e44;color:white;font:18px system-ui"><h1>Sin conexión</h1><p>Necesitás internet para consultar información turística actualizada y condiciones de acceso.</p><button onclick="location.reload()" style="padding:14px;border-radius:12px;border:0;font:inherit">Reintentar</button></body></html>';
+self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
+self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url),scope=new URL(self.registration.scope);if(r.method!=='GET'||r.mode!=='navigate'||u.origin!==scope.origin||!(u.pathname===scope.pathname||u.pathname===scope.pathname+'index.html'))return;e.respondWith(fetch(r,{cache:'no-store'}).catch(()=>new Response(offline,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'}})));});
