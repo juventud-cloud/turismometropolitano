@@ -1,0 +1,14 @@
+V5.5.2: pruebas unitarias de la función missing52 extraída del HTML real (Node.js).
+OK: evento sin foto ni coords
+OK: atractivo sin coords
+OK: evento sin fecha
+OK: atractivo sin dirección
+OK: circuito sin trazado
+OK: sendero sin validación
+OK: circuito con trazado sin validar
+OK: sendero con datos completos
+OK: evento con coordenada parcial
+OK: evento con fechas invertidas
+Sintaxis de scripts inline y hashes CSP verificados.
+Migración legible idéntica a las 42 instrucciones decodificadas de V5.5.1. No ejecutada en PostgreSQL.
+No se repitieron pruebas de navegador, Safari ni Supabase real. Las capturas restantes son de V5.5/V5.5.1.

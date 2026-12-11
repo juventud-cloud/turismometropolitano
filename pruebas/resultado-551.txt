@@ -1,0 +1,2 @@
+Gestión 390px: cambio entre 4 tipos, campos condicionales, coordenadas opcionales visibles; sin errores de JS/CSP
+Gestión 1440px: cambio entre 4 tipos, campos condicionales, coordenadas opcionales visibles; sin errores de JS/CSP
