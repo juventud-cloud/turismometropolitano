@@ -1,0 +1,5 @@
+index.html: sintaxis scripts inline y hashes CSP comprobados; referencias HTML locales presentes.
+gestion.html: sintaxis scripts inline y hashes CSP comprobados; referencias HTML locales presentes.
+turismo.webmanifest: JSON y recursos locales presentes.
+gestion.webmanifest: JSON y recursos locales presentes.
+JavaScript local: sintaxis comprobada. Sin pruebas de navegador, SQL, Deno ni acceso de producción en esta entrega.
